@@ -1,8 +1,8 @@
 {
   "name": "مساحة أمان",
   "short_name": "مساحة أمان",
-  "start_url": "/Remonwaheed-/",
-  "scope": "/Remonwaheed-/",
+  "start_url": "/msaha_aman/",
+  "scope": "/msaha_aman/",
   "display": "standalone",
   "background_color": "#0f1b2d",
   "theme_color": "#0f1b2d",
@@ -13,7 +13,13 @@
       "src": "./icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
