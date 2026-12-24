@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://remonw2711-hub.github.io/safespace/</loc>
+    <loc>https://remonw2711-hub.github.io/msaha_aman/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://remonw2711-hub.github.io/safespace/download.html</loc>
+    <loc>https://remonw2711-hub.github.io/msaha_aman/download.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remonw2711-hub.github.io/msaha_aman/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
