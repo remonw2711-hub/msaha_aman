@@ -4,137 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>مساحة أمان | دعم نفسي وجلسات فردية وجماعية أونلاين</title>
-  <meta name="description" content="منصة مساحة أمان مع أخصائي نفسي أ. ريمون وحيد: وفّر وقتك ومجهودك وفرّغ الكبت في مكان آمن من كل المحافظات ومن خارج مصر، خصوصية كاملة، كود سري، وأول جلسة مجانية." />
-  <meta name="keywords" content="مساحة أمان, دعم نفسي أونلاين, جلسات نفسية, جلسات جماعية, أخصائي نفسي, ريمون وحيد, استشارات نفسية خارج مصر" />
+  <meta name="description" content="منصة مساحة أمان مع أخصائي نفسي أ. ريمون وحيد: جلسات دعم نفسي فردية وجماعية أونلاين بخصوصية كاملة." />
+  <meta name="theme-color" content="#0f1b2d" />
   <link rel="canonical" href="https://remonw2711-hub.github.io/msaha_aman/" />
+  <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./icon.png" />
-  <meta property="og:title" content="مساحة أمان | دعم نفسي آمن من أي مكان" />
-  <meta property="og:description" content="وفّر وقتك ومجهودك وابدأ أول جلسة مجانية بهوية مجهولة أو بالاسم مع أخصائي نفسي أ. ريمون وحيد." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://remonw2711-hub.github.io/msaha_aman/" />
   <style>
-    :root {
-      --bg: #0b1220;
-      --card: #131d33;
-      --card-2: #0f172a;
-      --border: #273859;
-      --gold: #fbbf24;
-      --gold-soft: rgba(251, 191, 36, 0.14);
-      --text: #f8fafc;
-      --muted: #cbd5e1;
-      --ok: #34d399;
-    }
-    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-      background: radial-gradient(circle at top, #172544 0%, var(--bg) 55%);
-      color: var(--text);
+      background: #0b1220;
+      color: #f8fafc;
       line-height: 1.75;
     }
-    .container { max-width: 960px; margin: 0 auto; padding: 28px 18px 64px; }
-    .topbar {
-      display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;
-      background: var(--card-2); border: 1px solid var(--border); border-radius: 14px; padding: 12px 18px;
-      margin-bottom: 22px; font-size: 0.92rem;
-    }
-    .badge { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(251,191,36,0.35); padding: 4px 12px; border-radius: 999px; font-weight: 600; }
-    .hero {
-      background: linear-gradient(145deg, var(--card), var(--card-2));
-      border: 1px solid var(--border); border-radius: 22px; padding: 34px 26px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-    }
-    h1 { margin: 10px 0 12px; font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--gold); }
-    .lead { color: var(--muted); font-size: 1.08rem; max-width: 74ch; margin: 0 0 18px; }
-    .hook-box {
-      background: rgba(251, 191, 36, 0.08);
-      border-right: 4px solid var(--gold);
-      border-radius: 12px;
-      padding: 14px 18px;
-      color: #f8fafc;
-      margin-bottom: 22px;
-      font-size: 1rem;
-    }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
-    .btn {
-      display: inline-block; text-decoration: none; font-weight: 700;
-      padding: 13px 20px; border-radius: 12px; transition: 0.2s;
-    }
-    .btn-primary { background: var(--gold); color: #0b1220; }
-    .btn-contact { background: var(--ok); color: #062218; }
-    .btn-ghost { border: 1px solid var(--border); color: var(--text); background: rgba(255,255,255,0.03); }
-    .section { margin-top: 28px; }
-    .section-title { font-size: 1.35rem; margin: 0 0 14px; color: var(--gold); }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .container { max-width: 900px; margin: 0 auto; padding: 28px 18px 60px; }
     .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+      background: #131d33;
+      border: 1px solid #273859;
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 18px;
     }
-    .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: #fff; }
-    .card p, .card li { color: var(--muted); font-size: 0.96rem; }
-    .card ol, .card ul { margin: 8px 0 0; padding-right: 20px; }
-    .tag { display: inline-block; font-size: 0.82rem; color: var(--ok); font-weight: 700; margin-bottom: 6px; }
-    .faq details {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px 18px; margin-bottom: 10px;
+    h1 { margin: 0 0 10px; color: #fbbf24; }
+    p { color: #cbd5e1; margin: 0 0 14px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn {
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #fbbf24;
+      color: #0b1220;
     }
-    .faq summary { cursor: pointer; font-weight: 700; color: #fff; }
-    .faq p { margin: 10px 0 0; color: var(--muted); font-size: 0.95rem; }
-    footer {
-      margin-top: 36px; text-align: center; color: var(--muted); font-size: 0.9rem;
-      border-top: 1px solid var(--border); padding-top: 20px;
-    }
-    .disclaimer { font-size: 0.84rem; color: #94a3b8; margin-top: 8px; }
+    .btn-sec { background: #34d399; color: #062218; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="topbar">
-      <span><strong>مساحة أمان</strong> — إشراف: <strong>أخصائي نفسي أ. ريمون وحيد</strong></span>
-      <span class="badge">متاح لكل المحافظات ومن خارج مصر</span>
-    </div>
-
-    <section class="hero">
-      <span class="badge">خصوصية كاملة • هوية مجهولة أو بالاسم</span>
+  <main class="container">
+    <section class="card">
       <h1>مساحة أمان 🌿</h1>
-      <p class="lead">
-        منصة دعم نفسي وجلسات فردية وجماعية أونلاين بإشراف <strong>أخصائي نفسي أ. ريمون وحيد</strong>.
-        سواء كنت في محافظة بعيدة أو خارج مصر، تقدر تبدأ بخطوة هادئة في غرفة خاصة بكود متابعة سري ومن غير أحكام.
-      </p>
-      <div class="hook-box">
-        <strong>مش محتاج تضيع وقتك ولا مجهودك:</strong> عارفين إن الزحمة والضغط والمشاوير بيخلوا ناس كتير تأجّل اهتمامها بنفسها. هنا وفّرنا عليك الطريق، وجمعنا لك مكان هادي تيجي تخرّج فيه الكبت واللي جواك في أي وقت يناسبك.
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="./download.html">تحميل التطبيق والبدء الآن</a>
-        <a class="btn btn-contact" href="./contact.html">حجز واستفسار فوري</a>
-        <a class="btn btn-ghost" href="#devices">طرق التشغيل على الأجهزة</a>
+      <p>منصة دعم نفسي وجلسات فردية وجماعية أونلاين بإشراف أخصائي نفسي أ. ريمون وحيد، بخصوصية كاملة من كل المحافظات ومن خارج مصر.</p>
+      <div class="cta">
+        <a class="btn" href="./download.html">تحميل التطبيق</a>
+        <a class="btn btn-sec" href="./contact.html">حجز واستفسار</a>
       </div>
     </section>
-
-    <section class="section">
-      <h2 class="section-title">الخدمات والنظام داخل المنصة</h2>
-      <div class="grid-3">
-        <div class="card">
-          <span class="tag">بداية مريحة</span>
-          <h3>أول جلسة فردية مجانية</h3>
-          <p>تجربة أولى تطمّن بيها على الأسلوب والراحة النفسية قبل أي التزام، بالاسم أو بهوية مجهولة.</p>
-        </div>
-        <div class="card">
-          <span class="tag">تفاعل آمن</span>
-          <h3>جلسات دعم جماعي مجانية</h3>
-          <p>غرف منظمة للقلق، الضغوط اليومية، والثقة بالنفس لتسمع وتشارك في بيئة محترمة.</p>
-        </div>
-        <div class="card">
-          <span class="tag">مرونة كاملة</span>
-          <h3>متابعة بأسعار ميسرة</h3>
-          <p>خيارات واضحة تناسب طلاب الجامعات، الموظفين، والمغتربين مع حجز مواعيد مسبقة.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="section-title">للمغتربين ومن خارج مصر</h2>
-      <div class="grid-2">
-        <div class="card">
-          <h3>وصول مفتوح بدون حظر</h3>
-          <p>الموقع
+  </main>
+</body>
+</html>
